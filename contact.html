@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Portofolio Saya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-wrapper">
+            <a href="index.html" class="brand-logo mono">&lt;NamaKamu/&gt;</a>
+            <ul class="nav-pills">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="about.html#education">Education</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="projects.html#portfolio">Portfolio</a></li>
+                <li><a href="certificates.html">Certificates</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="section-header">
+            <span class="pill-badge">Hubungi Kapan Saja</span>
+            <h2>Mari Terhubung! 💬</h2>
+            <p style="color: var(--text-muted);">Punya ide proyek, diskusi kolaborasi, atau tawaran magang? Yuk ngobrol santai!</p>
+        </div>
+
+        <div class="grid-2">
+            <!-- Kolom Kiri: Kontak Cepat & Sosmed -->
+            <div style="display: flex; flex-direction: column; gap: 20px;">
+                <!-- Kartu WhatsApp -->
+                <div class="bento-card">
+                    <span class="pill-badge">⚡ Respon Cepat</span>
+                    <h3>WhatsApp Langsung</h3>
+                    <div style="background: #f8fafc; padding: 12px; border-radius: 12px; border: 1px solid var(--border-light); margin: 12px 0; font-size: 0.85rem; color: var(--text-muted);">
+                        "Halo! Saya tertarik berdiskusi mengenai proyek kolaborasi / kesempatan kerja sama."
+                    </div>
+                    <!-- Ganti 6281234567890 dengan nomor WA kamu -->
+                    <a href="https://wa.me/6281234567890?text=Halo!%20Saya%20tertarik%20berdiskusi%20mengenai%20proyek%20kolaborasi." target="_blank" class="btn-primary" style="width: 100%;">
+                        Chat WhatsApp Sekarang
+                    </a>
+                </div>
+
+                <!-- Kartu Email & Sosmed -->
+                <div class="bento-card">
+                    <span class="pill-badge">Surel & Jejaring</span>
+                    <p style="font-weight: 700; margin-bottom: 14px;" class="mono">emailkamu@domain.com</p>
+                    <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                        <a href="mailto:emailkamu@domain.com" class="btn-outline" style="flex: 1;">Kirim Email</a>
+                        <a href="https://linkedin.com" target="_blank" class="btn-outline" style="flex: 1;">LinkedIn ↗</a>
+                        <a href="https://github.com" target="_blank" class="btn-outline" style="flex: 1;">GitHub ↗</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kolom Kanan: Formulir Kirim Pesan -->
+            <div class="bento-card">
+                <h3>⚡ Kirim Pesan Kilat</h3>
+                <p style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 16px;">Tinggalkan pesan langsung melalui formulir di bawah ini.</p>
+
+                <form onsubmit="alert('Terima kasih! Pesan kamu berhasil dikirim.'); return false;">
+                    <div class="form-group">
+                        <label>Nama Lengkap</label>
+                        <input type="text" class="form-control" placeholder="Contoh: Budi Santoso" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Nomor WA / Email</label>
+                        <input type="text" class="form-control" placeholder="budi@example.com / 0812xxx" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Isi Pesan</label>
+                        <textarea rows="4" class="form-control" placeholder="Tuliskan maksud atau ide diskusimu di sini..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary" style="width: 100%;">Kirim Pesan 🚀</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 Nama Kamu • Dibuat dengan penuh semangat</p>
+    </footer>
+
+</body>
+</html>

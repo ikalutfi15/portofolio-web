@@ -1,0 +1,1212 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio | Ika Lutfiani Rizqi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- FLOATING NAVBAR MENGAMBANG DI TENGAH -->
+    <div class="floating-nav-wrap">
+        <nav class="floating-navbar" aria-label="Navigasi Utama">
+            <div class="nav-brand-group">
+                <a href="#home" class="brand-name mono">&lt;Ika Lutfiani Rizqi/&gt;</a>
+                <span class="internship-pill mono">
+                    <span class="internship-dot"></span>
+                    Open for Internship
+                </span>
+            </div>
+
+            <div class="nav-links-track" id="navMenu">
+                <a href="#home" class="active">Home</a>
+                <a href="#about">About Me</a>
+                <a href="#education">Education</a>
+                <a href="#organization">Organization</a>
+                <a href="#projects">Project</a>
+                <a href="#certificates">Certificates</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <!-- Ganti href dengan nama file CV kamu, misalnya: CV_Ika_Lutfiani_Rizqi.pdf -->
+            <a href="https://drive.google.com/file/d/1_Y9ZrHRLij8ruf8TNhH9sljUr_lABdl6/view?usp=sharing"
+   target="_blank" rel="noopener noreferrer" class="btn-nav-cv">
+    View CV ↗
+</a>
+        </nav>
+    </div>
+
+    <!-- 1. HOME (FULL-SCREEN VISUAL ANIMASI) -->
+    <section id="home" class="home-cover">
+        <div class="blob-bg blob-1"></div>
+        <div class="blob-bg blob-2"></div>
+
+        <div class="visual-stage">
+            <div class="visual-frame">
+                <div class="floating-chip chip-top-left">✨ Software Engineering &amp; Web Dev</div>
+                <div class="floating-chip chip-bottom-right">🚀 Computer Vision &amp; UI/UX</div>
+
+                <!-- Ilustrasi Interaktif Beranimasi (Bisa diganti <img src="nama-gambar.png" class="hero-illustration">) -->
+                <svg class="hero-illustration" viewBox="0 0 700 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="gradMain" x1="0" y1="0" x2="700" y2="360" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#a81c5a"/>
+                            <stop offset="100%" stop-color="#6b21a8"/>
+                        </linearGradient>
+                        <linearGradient id="gradSoft" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#fdf2f8"/>
+                            <stop offset="100%" stop-color="#ede9fe"/>
+                        </linearGradient>
+                    </defs>
+
+                    <!-- Jendela Browser Utama -->
+                    <rect x="90" y="30" width="520" height="290" rx="22" fill="#1e1b2e"/>
+                    <rect x="90" y="30" width="520" height="40" rx="22" fill="#2a2640"/>
+                    <circle cx="118" cy="50" r="6" fill="#ff5f56"/>
+                    <circle cx="138" cy="50" r="6" fill="#ffbd2e"/>
+                    <circle cx="158" cy="50" r="6" fill="#27c93f"/>
+                    <rect x="230" y="42" width="240" height="16" rx="8" fill="#1e1b2e"/>
+
+                    <!-- Panel Kiri: Baris Kode Beranimasi -->
+                    <rect x="120" y="92" width="140" height="10" rx="5" fill="#c084fc">
+                        <animate attributeName="width" values="100;160;100" dur="3s" repeatCount="indefinite"/>
+                    </rect>
+                    <rect x="120" y="114" width="190" height="10" rx="5" fill="#f472b6">
+                        <animate attributeName="width" values="190;130;190" dur="3.5s" repeatCount="indefinite"/>
+                    </rect>
+                    <rect x="140" y="136" width="150" height="10" rx="5" fill="#38bdf8"/>
+                    <rect x="140" y="158" width="120" height="10" rx="5" fill="#86efac">
+                        <animate attributeName="width" values="120;175;120" dur="2.8s" repeatCount="indefinite"/>
+                    </rect>
+                    <rect x="120" y="180" width="170" height="10" rx="5" fill="#fde047"/>
+                    <rect x="120" y="212" width="200" height="75" rx="14" fill="#2a2640"/>
+                    <circle cx="155" cy="249" r="18" fill="url(#gradMain)"/>
+                    <rect x="188" y="236" width="105" height="10" rx="5" fill="#e2e8f0"/>
+                    <rect x="188" y="254" width="75" height="8" rx="4" fill="#94a3b8"/>
+
+                    <!-- Panel Kanan: Kartu Visual UI -->
+                    <rect x="360" y="92" width="220" height="195" rx="18" fill="url(#gradSoft)"/>
+                    <rect x="382" y="114" width="176" height="88" rx="12" fill="url(#gradMain)">
+                        <animate attributeName="opacity" values="0.9;1;0.9" dur="3s" repeatCount="indefinite"/>
+                    </rect>
+                    <polygon points="462,145 462,171 484,158" fill="#ffffff"/>
+                    <rect x="382" y="218" width="130" height="12" rx="6" fill="#6b21a8"/>
+                    <rect x="382" y="240" width="170" height="10" rx="5" fill="#94a3b8"/>
+                    <rect x="382" y="260" width="95" height="14" rx="7" fill="#a81c5a"/>
+                </svg>
+            </div>
+        </div>
+
+        <a href="#about" class="scroll-cue">
+            <div class="mouse-icon">
+                <div class="mouse-wheel"></div>
+            </div>
+            <span>Scroll ke bawah untuk mengenal saya</span>
+        </a>
+    </section>
+
+    <main class="container">
+
+        <!-- 2. ABOUT ME -->
+        <section id="about" class="page-section about-section">
+            <div class="about-balanced-grid">
+                <!-- Kolom Kiri: Kotak Foto PDL Organisasi -->
+                <div class="about-photo-box reveal-left">
+                    <div class="about-photo-frame">
+                        <span class="about-photo-tag">● Active Student &amp; Dev</span>
+                        <img src="profile-pdl.jpeg" alt="Ika Lutfiani Rizqi memakai PDL organisasi">
+                    </div>
+
+                    <div class="about-photo-meta-row" style="grid-template-columns: 1fr;">
+    <div class="about-photo-meta-card">
+        <span>Kampus</span>
+        <strong>Politeknik Negeri Semarang</strong>
+    </div>
+    <div class="about-photo-meta-card">
+        <span>Prodi</span>
+        <strong>D3 Teknik Informatika</strong>
+    </div>
+</div>
+                </div>
+
+                <!-- Kolom Kanan: Konten Asli (Judul, Deskripsi, Tombol, Stats & Terminal) -->
+                <div class="about-right-stack reveal-right">
+                    <div>
+                        <span class="pill-badge">● About Me</span>
+                        <h1 class="hero-title">
+                            Hi, I'm Ika Lutfiani Rizqi.<br>
+                            <span class="gradient-text">Designing Web &amp; Intelligent Solutions</span>
+                        </h1>
+                        <p class="hero-desc">
+                            Mahasiswa semester 5 Jurusan Teknik Elektro, Prodi D3-Teknik Informatika, Politeknik Negeri Semarang, yang berfokus pada Software Engineering, Web Development, Computer Vision, UI/UX Design, Networking, hingga Cyber Security. Berpengalaman merancang serta membangun aplikasi web sekaligus mengintegrasikan model deteksi objek berbasis Python, YOLOv8, dan Flask pada proyek Tugas Akhir. Didukung kemampuan analisis yang kuat, daya adaptasi tinggi, dan perhatian pada detail visual, saya berkomitmen menghadirkan solusi digital yang fungsional, rapi, dan responsif.
+                        </p>
+                        <div class="hero-buttons">
+                            <a href="#projects" class="btn-primary">View My Projects 🚀</a>
+                            <a href="https://drive.google.com/file/d/1_Y9ZrHRLij8ruf8TNhH9sljUr_lABdl6/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn-outline">View CV ↗</a>
+                        </div>
+                        <div class="stats-row">
+                            <div class="stat-box">
+                                <h3 class="counter" data-target="6">0</h3>
+                                <p>IT PROJECTS</p>
+                            </div>
+                            <div class="stat-box">
+                                <h3 class="counter" data-target="3">0</h3>
+                                <p>SERTIFIKASI</p>
+                            </div>
+                            <div class="stat-box">
+                                <h3 class="counter" data-target="2027">0</h3>
+                                <p>OPEN FOR INTERNSHIP</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Kartu Terminal Coding Interaktif -->
+                    <div class="terminal-card">
+                        <div class="terminal-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                            <span class="mono" style="font-size: 0.75rem; color: #94a3b8; margin-left: 8px;">ika@portfolio ~ zsh</span>
+                            <button type="button" class="btn-replay-code mono" id="replayTypingBtn">↻ Ketik Ulang</button>
+                        </div>
+                        <pre class="code-block mono"><span id="typedCode"></span><span class="typing-cursor"></span></pre>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. EDUCATION (SUB-JUDUL TERPISAH, MEMANJANG PENUH & INTERAKTIF) -->
+        <section id="education" class="page-section education-section">
+            <div class="section-header edu-reveal">
+                <span class="pill-badge">Academic Learning & Background</span>
+                <h2>Education</h2>
+            </div>
+
+            <!-- SUB-JUDUL 1: PENDIDIKAN FORMAL -->
+            <div class="edu-group-header edu-reveal">
+                <h3 class="edu-group-title">🎓 Formal Education</h3>
+                <span class="edu-group-sub">Academic</span>
+            </div>
+
+            <div class="edu-timeline-full">
+                <!-- 1. Pendidikan Formal -->
+                <div class="edu-row edu-reveal">
+                    <div class="edu-node">1</div>
+                    <div class="edu-card-full">
+                        <div class="edu-top-meta">
+                            <div style="display: flex; gap: 8px; flex-wrap: wrap; align-items: center;">
+                                <span class="pill-badge" style="margin-bottom: 0;">Formal</span>
+                                <span class="pill-badge" style="margin-bottom: 0; background: #fdf2f8; color: var(--primary-pink);">2024 – Present</span>
+                            </div>
+                            <span class="mono" style="font-size: 0.82rem; font-weight: 600; color: var(--primary-purple);">D3 Teknik Informatika</span>
+                        </div>
+                        <div>
+                            <h3 class="edu-title-glow">Politeknik Negeri Semarang</h3>
+                        </div>
+                        <div>
+                            <span class="edu-sub-glow">Jurusan Teknik Elektro • Program Studi D3-Teknik Informatika</span>
+                        </div>
+                        <p class="edu-desc-glow">
+                            Mempelajari pengembangan perangkat lunak, pengembangan web, basis data, UI/UX, jaringan komputer, serta keamanan sistem.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 2. Pendidikan Formal (SMA) -->
+                <div class="edu-row edu-reveal">
+                    <div class="edu-node">2</div>
+                    <div class="edu-card-full">
+                        <div class="edu-top-meta">
+                            <div style="display: flex; gap: 8px; flex-wrap: wrap; align-items: center;">
+                                <span class="pill-badge" style="margin-bottom: 0;">Formal</span>
+                                <span class="pill-badge" style="margin-bottom: 0; background: #fdf2f8; color: var(--primary-pink);">2021 - 2024 (Undergraduate)</span>
+                            </div>
+                            <span class="mono" style="font-size: 0.82rem; font-weight: 600; color: var(--primary-purple);">MIPA</span>
+                        </div>
+                        <div>
+                            <h3 class="edu-title-glow">SMA Negeri 3 Pati</h3>
+                        </div>
+                        <div>
+                            <span class="edu-sub-glow">Jurusan Matematika & IPA</span>
+                        </div>
+                        <p class="edu-desc-glow">
+                            Menumbuhkan kebiasaan belajar terstruktur, kemampuan analisis, dan kerja sama tim sebagai bekal memasuki pendidikan tinggi di bidang teknologi.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SUB-JUDUL 2: NON-FORMAL & PELATIHAN -->
+            <div class="edu-group-header edu-reveal">
+                <h3 class="edu-group-title" style="color: var(--primary-pink);">💻 Non-Formal Education &amp; Courses</h3>
+                <span class="edu-group-sub">Courses &amp; Self Learning</span>
+            </div>
+
+            <div class="edu-timeline-full">
+                <!-- 3. Pendidikan Non-Formal -->
+                <div class="edu-row edu-reveal">
+                    <div class="edu-node">3</div>
+                    <div class="edu-card-full">
+                        <div class="edu-top-meta">
+                            <div style="display: flex; gap: 8px; flex-wrap: wrap; align-items: center;">
+                                <span class="pill-badge" style="margin-bottom: 0;">Non-Formal</span>
+                                <span class="pill-badge" style="margin-bottom: 0; background: #fdf2f8; color: var(--primary-pink);">2025 – 2026</span>
+                            </div>
+                            <span class="mono" style="font-size: 0.82rem; font-weight: 600; color: var(--primary-purple);">Cisco Networking Academy &amp; Solusi247</span>
+                        </div>
+                        <div>
+                            <h3 class="edu-title-glow">Industrial Cybersecurity, CCNA &amp; Big Data Analyst</h3>
+                        </div>
+                        <div>
+                            <span class="edu-sub-glow">Sertifikasi Keamanan Siber, Jaringan &amp; Analisis Data</span>
+                        </div>
+                        <p class="edu-desc-glow">
+                            Menyelesaikan pelatihan dan asesmen Industrial Cybersecurity Essentials (2026), CCNA: Switching, Routing, and Wireless Essentials (2025), serta sertifikasi Associate Big Data Analyst.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 4. Pendidikan Non-Formal / Bahasa -->
+                <div class="edu-row edu-reveal">
+                    <div class="edu-node">4</div>
+                    <div class="edu-card-full">
+                        <div class="edu-top-meta">
+                            <div style="display: flex; gap: 8px; flex-wrap: wrap; align-items: center;">
+                                <span class="pill-badge" style="margin-bottom: 0;">Non-Formal</span>
+                                <span class="pill-badge" style="margin-bottom: 0; background: #fdf2f8; color: var(--primary-pink);">2025</span>
+                            </div>
+                            <span class="mono" style="font-size: 0.82rem; font-weight: 600; color: var(--primary-purple);">Kampung Inggris Pare</span>
+                        </div>
+                        <div>
+                            <h3 class="edu-title-glow">Basic Intensive English Program</h3>
+                        </div>
+                        <div>
+                            <span class="edu-sub-glow">Program Intensif Bahasa Inggris (1 Bulan)</span>
+                        </div>
+                        <p class="edu-desc-glow">
+                            Mengikuti program intensif satu bulan dengan capaian rata-rata 83 (Satisfactory) pada aspek grammar, speaking, pronunciation, dan vocabulary.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 5. Studi Mandiri -->
+                <div class="edu-row edu-reveal">
+                    <div class="edu-node">5</div>
+                    <div class="edu-card-full">
+                        <div class="edu-top-meta">
+                            <div style="display: flex; gap: 8px; flex-wrap: wrap; align-items: center;">
+                                <span class="pill-badge" style="margin-bottom: 0;">Non-Formal</span>
+                                <span class="pill-badge" style="margin-bottom: 0; background: #fdf2f8; color: var(--primary-pink);">Continuous</span>
+                            </div>
+                            <span class="mono" style="font-size: 0.82rem; font-weight: 600; color: var(--primary-purple);">Self-Paced &amp; Lab</span>
+                        </div>
+                        <div>
+                            <h3 class="edu-title-glow">Web Development, Computer Vision &amp; UI/UX</h3>
+                        </div>
+                        <div>
+                            <span class="edu-sub-glow">Praktikum, Proyek Mandiri &amp; Eksplorasi Desain</span>
+                        </div>
+                        <p class="edu-desc-glow">
+                            Terus mengasah kemampuan pengembangan web, pengolahan citra digital, serta perancangan antarmuka di Figma dan VS Code.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. ORGANIZATION (PENGALAMAN ORGANISASI INTERAKTIF) -->
+        <section id="organization" class="page-section organization-section">
+            <div class="section-header org-reveal">
+                <span class="pill-badge">Teamwork &amp; Coordination</span>
+                <h2>Organization Experience</h2>
+            </div>
+
+            <div class="grid-2">
+                <!-- Peran 1: Penasihat -->
+                <div class="org-card org-reveal">
+                    <div class="org-meta-row">
+                        <span class="org-period-badge">22 Mei 2026 – Present</span>
+                        <span class="mono" style="font-size: 0.76rem; font-weight: 600; color: var(--primary-pink);">Advisory Role</span>
+                    </div>
+                    <h3 class="org-role-title">Penasihat Divisi Kewirausahaan dan Sponsorship</h3>
+                    <p class="org-org-name">Himpunan Mahasiswa Elektro Polines</p>
+                    <p class="org-category">Himpunan Kemahasiswaan</p>
+                    <p class="org-desc">
+                        Memberikan arahan strategis, pengawasan, serta bimbingan kepada Divisi Kewirausahaan dan Sponsorship dalam penyusunan proposal, pencarian mitra kerja sama, dan proses negosiasi. Selain itu, mendampingi pengurus divisi dalam merancang dan mengelola program kewirausahaan agar organisasi dapat mandiri secara finansial.
+                    </p>
+                    <div class="org-highlights">
+                        <span class="org-chip">Arahan Strategis</span>
+                        <span class="org-chip">Kemitraan &amp; Negosiasi</span>
+                        <span class="org-chip">Kemandirian Finansial</span>
+                    </div>
+                </div>
+
+                <!-- Peran 2: Sekretaris -->
+                <div class="org-card org-reveal">
+                    <div class="org-meta-row">
+                        <span class="org-period-badge">May 11, 2026 – May 22, 2026</span>
+                        <span class="mono" style="font-size: 0.76rem; font-weight: 600; color: var(--primary-purple);">Secretariat Role</span>
+                    </div>
+                    <h3 class="org-role-title">Sekretaris Divisi Kewirausahaan dan Sponsorship</h3>
+                    <p class="org-org-name">Himpunan Mahasiswa Elektro Polines</p>
+                    <p class="org-category">Himpunan Kemahasiswaan</p>
+                    <p class="org-desc">
+                        Mengelola administrasi dan persuratan divisi, mulai dari penyusunan proposal sponsorship, surat penawaran, hingga dokumen MoU mitra eksternal. Bertanggung jawab atas pengarsipan dokumen kerja sama, serta pengelolaan notulensi rapat dan alur komunikasi internal divisi agar seluruh program kerja berjalan terstruktur.
+                    </p>
+                    <div class="org-highlights">
+                        <span class="org-chip">Proposal &amp; MoU</span>
+                        <span class="org-chip">Pengarsipan Dokumen</span>
+                        <span class="org-chip">Notulensi &amp; Koordinasi</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. PROJECT (BERGAMBAR, ANIMASI SCROLL & DATA PROYEK LENGKAP) -->
+        <section id="projects" class="page-section projects-section">
+            <div class="section-header proj-reveal">
+                <span class="pill-badge">Featured Projects</span>
+                <h2>Project</h2>
+            </div>
+
+            <div class="grid-2">
+                <!-- Proyek 1: Personal Portfolio Website (Terbaru) -->
+                <div class="proj-card proj-reveal">
+                    <div class="proj-thumb-box">
+                        <span class="proj-period-chip">Nov 2026</span>
+                        <img src="assets/proj-portofolio.png" alt="Personal Portfolio Website"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="proj-thumb-placeholder" style="display:none;">
+                            <span>🌐 Personal Portfolio Website</span>
+                            <span style="font-size:0.74rem; color:var(--text-muted); font-weight:500;">Taruh gambar: proj-portofolio.png</span>
+                        </div>
+                    </div>
+
+                    <h3 class="proj-title">Personal Portfolio Website | Proyek Mandiri</h3>
+                    <p class="proj-desc">
+                        Merancang dan membangun website portofolio interaktif responsif menggunakan HTML, CSS, dan JavaScript. Dilengkapi animasi berbasis scroll, simulasi terminal coding interaktif, efek spotlight kursor, serta katalog proyek dan sertifikasi.
+                    </p>
+                    <div class="tech-tags">
+                        <span class="tech-tag">HTML5</span>
+                        <span class="tech-tag">CSS3</span>
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">UI/UX</span>
+                    </div>
+                    <div class="proj-actions">
+                        <a href="https://github.com/ikalutfi15" target="_blank" class="btn-proj-primary">Open Repo ↗</a>
+                        <button type="button" class="btn-proj-secondary" onclick="openProjectModal('portofolio')">Details</button>
+                    </div>
+                </div>
+
+                <!-- Proyek 2: Deteksi Tas Tertinggal YOLOv8 -->
+                <div class="proj-card proj-reveal">
+                    <div class="proj-thumb-box">
+                        <span class="proj-period-chip">Okt 1, 2026 – Present</span>
+                        <img src="assets/proj-deteksi-tas.png" alt="Deteksi Tas Tertinggal YOLOv8"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="proj-thumb-placeholder" style="display:none;">
+                            <span>🎥 CCTV Computer Vision • YOLOv8</span>
+                            <span style="font-size:0.74rem; color:var(--text-muted); font-weight:500;">Taruh gambar: proj-deteksi-tas.png</span>
+                        </div>
+                    </div>
+
+                    <h3 class="proj-title">Implementasi Sistem Monitoring Kamera CCTV Berbasis Computer Vision untuk Deteksi Tas Tertinggal di Area Kampus Menggunakan YOLOv8 | Tugas Kuliah</h3>
+                    <p class="proj-desc">
+                        Mengembangkan sistem pemantauan berbasis Computer Vision untuk mendeteksi tas tertinggal pada CCTV kampus. Bertugas dalam pelabelan citra, pelatihan model YOLOv8 untuk akurasi optimal, serta perancangan antarmuka front-end dan back-end web guna menampilkan hasil pantauan serta sistem peringatan otomatis.
+                    </p>
+                    <div class="tech-tags">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">YOLOv8</span>
+                        <span class="tech-tag">OpenCV</span>
+                        <span class="tech-tag">Web Dashboard</span>
+                    </div>
+                    <div class="proj-actions">
+                        <a href="https://github.com/ikalutfi15/deteksi-tas.git" target="_blank" class="btn-proj-primary">Open Repo ↗</a>
+                        <button type="button" class="btn-proj-secondary" onclick="openProjectModal('yolo')">Details</button>
+                    </div>
+                </div>
+
+                <!-- Proyek 3: POLIVENTS -->
+                <div class="proj-card proj-reveal">
+                    <div class="proj-thumb-box">
+                        <span class="proj-period-chip">Apr 1, 2026 – Jul 15, 2026</span>
+                        <img src="assets/proj-polivents.png" alt="Sistem Informasi Seminar dan Konferensi POLIVENTS"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="proj-thumb-placeholder" style="display:none;">
+                            <span>🎟️ Event &amp; Conference Platform • POLIVENTS</span>
+                            <span style="font-size:0.74rem; color:var(--text-muted); font-weight:500;">Taruh gambar: proj-polivents.png</span>
+                        </div>
+                    </div>
+
+                    <h3 class="proj-title">Sistem Informasi Seminar dan Konferensi POLIVENTS | Tugas Kuliah</h3>
+                    <p class="proj-desc">
+                        Mengembangkan platform web all-in-one event management untuk seminar dan konferensi ilmiah. Berperan dalam perancangan antarmuka, pengelolaan data pendaftaran, transaksi tiket terpadu, serta sistem review paper guna mengeliminasi administrasi konvensional agar pengelolaan acara kampus menjadi lebih terstruktur dan efisien.
+                    </p>
+                    <div class="tech-tags">
+                        <span class="tech-tag">Web Development</span>
+                        <span class="tech-tag">UI &amp; Workflow</span>
+                        <span class="tech-tag">Ticketing &amp; Paper</span>
+                    </div>
+                    <div class="proj-actions">
+                        <a href="http://git.informatikapolines.id/Kelompok9-Polivents/polivents.git" target="_blank" class="btn-proj-primary">Open Repo ↗</a>
+                        <button type="button" class="btn-proj-secondary" onclick="openProjectModal('polivents')">Details</button>
+                    </div>
+                </div>
+
+                <!-- Proyek 4: Game 2D AMAZEIQ -->
+                <div class="proj-card proj-reveal">
+                    <div class="proj-thumb-box">
+                        <span class="proj-period-chip">Jun 6, 2026 – Jul 17, 2026</span>
+                        <img src="assets/proj-amazeiq.png" alt="Pengembangan Game 2D AMAZEIQ"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="proj-thumb-placeholder" style="display:none;">
+                            <span>🧩 2D Maze &amp; Quiz Game • AMAZEIQ</span>
+                            <span style="font-size:0.74rem; color:var(--text-muted); font-weight:500;">Taruh gambar: proj-amazeiq.png</span>
+                        </div>
+                    </div>
+
+                    <h3 class="proj-title">Pengembangan Game 2D AMAZEIQ | Tugas Kuliah</h3>
+                    <p class="proj-desc">
+                        Mengembangkan game edukasi 2D AMAZEIQ berbasis labirin menggunakan Unity. Bertanggung jawab dalam pembuatan mekanik permainan, pengaturan alur skor dan waktu, sistem kuis interaktif, serta implementasi navigasi guna menghadirkan pengalaman bermain yang edukatif dan menarik.
+                    </p>
+                    <div class="tech-tags">
+                        <span class="tech-tag">Unity 2D</span>
+                        <span class="tech-tag">Game Mechanics</span>
+                        <span class="tech-tag">Interactive Quiz</span>
+                    </div>
+                    <div class="proj-actions">
+                        <a href="https://drive.google.com/file/d/1bpBYoZwRo8rJpxrOObcYVdn73JLw3eKe/view?usp=sharing" target="_blank" class="btn-proj-primary">Open Link ↗</a>
+                        <button type="button" class="btn-proj-secondary" onclick="openProjectModal('amazeiq')">Details</button>
+                    </div>
+                </div>
+
+                <!-- Proyek 5: K3 Dental Care -->
+                <div class="proj-card proj-reveal">
+                    <div class="proj-thumb-box">
+                        <span class="proj-period-chip">Sep 1, 2025 – Jan 27, 2026</span>
+                        <img src="assets/proj-klinikgigi.png" alt="Aplikasi dan Website Admin K3 Dental Care"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="proj-thumb-placeholder" style="display:none;">
+                            <span>🦷 Dental Clinic &amp; Home Care • K3 Dental Care</span>
+                            <span style="font-size:0.74rem; color:var(--text-muted); font-weight:500;">Taruh gambar: proj-klinikgigi.png</span>
+                        </div>
+                    </div>
+
+                    <h3 class="proj-title">Aplikasi dan Website Admin K3 Dental Care | Tugas Kuliah</h3>
+                    <p class="proj-desc">
+                        Mengembangkan aplikasi dan website layanan kesehatan gigi K3 Dental Care untuk reservasi klinik serta Home Care. Bertugas merancang sistem manajemen pasien, penjadwalan dokter, pembayaran nontunai, dan rekam medis digital guna mempermudah operasional klinik secara efisien.
+                    </p>
+                    <div class="tech-tags">
+                        <span class="tech-tag">Web &amp; Admin</span>
+                        <span class="tech-tag">Booking &amp; Medical Record</span>
+                        <span class="tech-tag">Home Care</span>
+                    </div>
+                    <div class="proj-actions">
+                        <a href="https://github.com/wikadprly/klinikgigi.git" target="_blank" class="btn-proj-primary">Open Repo ↗</a>
+                        <button type="button" class="btn-proj-secondary" onclick="openProjectModal('klinikgigi')">Details</button>
+                    </div>
+                </div>
+
+                <!-- Proyek 6: UI/UX Aplikasi Tripfy (2025) -->
+                <div class="proj-card proj-reveal">
+                    <div class="proj-thumb-box">
+                        <span class="proj-period-chip">2025</span>
+                        <img src="assets/proj-tripfy.png" alt="Desain UI/UX Aplikasi Wisata Tripfy"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="proj-thumb-placeholder" style="display:none;">
+                            <span>🗺️ UI/UX Travel Guide App • Tripfy</span>
+                            <span style="font-size:0.74rem; color:var(--text-muted); font-weight:500;">Taruh gambar: proj-tripfy.png</span>
+                        </div>
+                    </div>
+
+                    <h3 class="proj-title">Desain UI/UX Aplikasi Wisata Tripfy | Proyek UI/UX</h3>
+                    <p class="proj-desc">
+                        Merancang desain antarmuka dan pengalaman pengguna (UI/UX) aplikasi panduan wisata seluruh Indonesia. Menyediakan fitur eksplorasi destinasi wisata berdasarkan kategori dan lokasi terdekat, penyusunan itinerary rencana liburan, serta fitur ulasan dan rating tempat wisata.
+                    </p>
+                    <div class="tech-tags">
+                        <span class="tech-tag">UI/UX Design</span>
+                        <span class="tech-tag">Figma</span>
+                        <span class="tech-tag">Mobile App</span>
+                        <span class="tech-tag">Prototyping</span>
+                    </div>
+                    <div class="proj-actions">
+                        <a href="https://www.figma.com/design/fyqxCbtVVivn9dEBg85sgy/Kelompok-4-Tripfy?node-id=8-261&t=Xyk1BICdjYHFTzxD-1" target="_blank" class="btn-proj-primary">View Design ↗</a>
+                        <button type="button" class="btn-proj-secondary" onclick="openProjectModal('tripfy')">Details</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODAL DETAIL PROYEK -->
+        <div class="proj-modal-backdrop" id="projModal" onclick="if(event.target===this) closeProjectModal()">
+            <div class="proj-modal-box">
+                <button type="button" class="proj-modal-close" onclick="closeProjectModal()">✕</button>
+                <span class="pill-badge" id="modalBadge">Detail Proyek</span>
+                <h3 id="modalTitle" style="font-size:1.15rem; font-weight:800; margin-bottom:8px;"></h3>
+                <p id="modalPeriod" class="mono" style="font-size:0.78rem; color:var(--primary-pink); font-weight:700; margin-bottom:12px;"></p>
+                <p id="modalRole" style="font-size:0.9rem; color:var(--text-muted); margin-bottom:16px;"></p>
+                <a id="modalLink" href="#" target="_blank" class="btn-primary" style="width:100%;">Kunjungi Tautan Proyek ↗</a>
+            </div>
+        </div>
+
+        <!-- 6. CERTIFICATES (LAMPIRAN SERTIFIKAT INFORMATIKA & BAHASA) -->
+        <section id="certificates" class="page-section certificates-section">
+            <div class="section-header cert-reveal">
+                <span class="pill-badge">Credentials &amp; Licenses</span>
+                <h2>Certificates</h2>
+            </div>
+
+            <div class="cert-filter-bar cert-reveal" id="certFilterBar">
+                <button type="button" class="cert-filter-btn active" data-filter="all">All (4)</button>
+                <button type="button" class="cert-filter-btn" data-filter="it">Networking &amp; Security</button>
+                <button type="button" class="cert-filter-btn" data-filter="data">Big Data</button>
+                <button type="button" class="cert-filter-btn" data-filter="language">Language</button>
+            </div>
+
+            <div class="grid-2" id="certGrid">
+                <!-- 1. Industrial Cybersecurity Essentials -->
+                <div class="cert-card cert-reveal" data-category="it">
+                    <span class="pill-badge">Cisco Networking Academy</span>
+                    <p class="cert-issuer">South Bandung Informatic • Completed 13 May 2026</p>
+                    <h3 class="cert-title">Industrial Cybersecurity Essentials</h3>
+                    <p class="cert-meta">
+                        <strong>Cert ID:</strong> <span class="mono">738675e4-15cd-42ec-bc50-c7d1179ae252</span><br>
+                        <strong>Focus:</strong> Industrial Network &amp; System Security
+                    </p>
+                    <div class="cert-actions">
+                        <button type="button" class="btn-proj-primary" onclick="openPdfPopup('Industrial Cybersecurity Essentials', 'cert-cybersecurity.pdf')">View PDF ↗</button>
+                        <button type="button" class="btn-proj-secondary" onclick="openCertModal('cyber')">Details</button>
+                    </div>
+                </div>
+
+                <!-- 2. CCNA: Switching, Routing, and Wireless Essentials -->
+                <div class="cert-card cert-reveal" data-category="it">
+                    <span class="pill-badge">Cisco Networking Academy</span>
+                    <p class="cert-issuer">South Bandung Informatic • Completed 27 Nov 2025</p>
+                    <h3 class="cert-title">CCNA: Switching, Routing, and Wireless Essentials</h3>
+                    <p class="cert-meta">
+                        <strong>Program:</strong> Cisco Networking Academy<br>
+                        <strong>Focus:</strong> Switching, Routing &amp; Wireless Infrastructure
+                    </p>
+                    <div class="cert-actions">
+                        <button type="button" class="btn-proj-primary" onclick="openPdfPopup('CCNA: Switching, Routing, and Wireless Essentials', 'cert-ccna.pdf')">View PDF ↗</button>
+                        <button type="button" class="btn-proj-secondary" onclick="openCertModal('ccna')">Details</button>
+                    </div>
+                </div>
+
+                <!-- 3. SOLUSI247 Certified Associate - Big Data Analyst -->
+                <div class="cert-card cert-reveal" data-category="data">
+                    <span class="pill-badge">SOLUSI 247 • DATALEARNS247</span>
+                    <p class="cert-issuer">Valid Until 31 January 2030</p>
+                    <h3 class="cert-title">Certified Associate — Big Data Analyst</h3>
+                    <p class="cert-meta">
+                        <strong>Certificate ID:</strong> <span class="mono">SCA511-2508-260141229</span><br>
+                        <strong>Focus:</strong> Data &amp; AI Analytics
+                    </p>
+                    <div class="cert-actions">
+                        <button type="button" class="btn-proj-primary" onclick="openPdfPopup('Certified Associate — Big Data Analyst', 'cert-bigdata.pdf')">View PDF ↗</button>
+                        <button type="button" class="btn-proj-secondary" onclick="openCertModal('bigdata')">Details</button>
+                    </div>
+                </div>
+
+                <!-- 4. Basic Intensive English Program -->
+                <div class="cert-card cert-reveal" data-category="language">
+                    <span class="pill-badge">Kampung Inggris Language</span>
+                    <p class="cert-issuer">Pare, Kediri • 22 February 2025</p>
+                    <h3 class="cert-title">Basic Intensive English Program (One Month)</h3>
+                    <p class="cert-meta">
+                        <strong>No:</strong> <span class="mono">35343 / IEP / II / 2025</span><br>
+                        <strong>Result:</strong> Average 83 (Satisfactory)
+                    </p>
+                    <div class="cert-actions">
+                        <button type="button" class="btn-proj-primary" onclick="openPdfPopup('Basic Intensive English Program', 'cert-english.pdf')">View PDF ↗</button>
+                        <button type="button" class="btn-proj-secondary" onclick="openCertModal('english')">Details</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODAL DETAIL SERTIFIKAT -->
+        <div class="proj-modal-backdrop" id="certModal" onclick="if(event.target===this) closeCertModal()">
+            <div class="proj-modal-box">
+                <button type="button" class="proj-modal-close" onclick="closeCertModal()">✕</button>
+                <span class="pill-badge" id="certModalBadge">Certificate Detail</span>
+                <h3 id="certModalTitle" style="font-size:1.15rem; font-weight:800; margin-bottom:8px;"></h3>
+                <p id="certModalMeta" class="mono" style="font-size:0.78rem; color:var(--primary-pink); font-weight:700; margin-bottom:12px;"></p>
+                <p id="certModalDesc" style="font-size:0.9rem; color:var(--text-muted); margin-bottom:16px;"></p>
+                <a id="certModalLink" href="#" target="_blank" class="btn-primary" style="width:100%;">Open Certificate File ↗</a>
+            </div>
+        </div>
+
+        <!-- POP-UP VIEWER PDF BESAR -->
+        <div class="pdf-modal-backdrop" id="pdfPopupModal" onclick="if(event.target===this) closePdfPopup()">
+            <div class="pdf-modal-window">
+                <div class="pdf-modal-header">
+                    <h3 class="pdf-modal-title" id="pdfPopupTitle">Certificate Preview</h3>
+                    <div class="pdf-modal-actions">
+                        <button type="button" class="pdf-modal-close" onclick="closePdfPopup()" aria-label="Tutup Pop-up">✕</button>
+                    </div>
+                </div>
+                <div class="pdf-modal-body">
+                    <iframe id="pdfPopupFrame" class="pdf-modal-frame" src="" title="PDF Preview"></iframe>
+                </div>
+            </div>
+        </div>
+
+        <!-- 7. CONTACT -->
+        <section id="contact" class="page-section contact-section">
+            <div class="section-header contact-reveal">
+                <span class="pill-badge">REACH OUT ANYTIME</span>
+                <h2>Contact — Let's Connect! 💬</h2>
+            </div>
+
+            <div class="contact-grid-layout">
+                <!-- Kolom Kiri: WhatsApp Langsung + Email & Sosial Media -->
+                <div class="contact-left-stack">
+                    <div class="wa-hero-card contact-reveal">
+                        <span class="wa-status-pill">
+                            <span class="wa-status-dot"></span>
+                            Fast Response
+                        </span>
+                        <h3>WhatsApp Direct</h3>
+                        <p>
+                            Open for internship opportunities, AI/Web collaboration projects, or casual discussions around technology.
+                        </p>
+                        <a href="https://wa.me/6282310803251?text=Halo%20Ika%2C%20saya%20tertarik%20terhubung%20terkait%20peluang%20internship%20atau%20kolaborasi%20proyek."
+                           target="_blank" rel="noopener noreferrer" class="btn-wa-white">
+                            💬 Chat via WhatsApp
+                        </a>
+                    </div>
+
+                    <div class="social-links-card contact-reveal">
+                        <!-- 1. Email -->
+                        <div class="contact-email-box">
+                            <div class="contact-email-icon">✉</div>
+                            <div>
+                                <div class="contact-email-label">Email</div>
+                                <a href="mailto:ikalutfianir@gmail.com" class="contact-email-value">
+                                    ikalutfianir@gmail.com
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- 2. LinkedIn -->
+                        <a href="https://www.linkedin.com/in/ika-lutfiani-rizqi-3a91893a2?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                           target="_blank" rel="noopener noreferrer" class="social-pill-item">
+                            <span class="social-pill-left">💼 linkedin.com/in/ika-lutfiani-rizqi</span>
+                            <span>↗</span>
+                        </a>
+
+                        <!-- 3. GitHub -->
+                        <a href="https://github.com/ikalutfi15"
+                           target="_blank" rel="noopener noreferrer" class="social-pill-item">
+                            <span class="social-pill-left">💻 github.com/ikalutfi15</span>
+                            <span>↗</span>
+                        </a>
+
+                        <!-- 4. Instagram -->
+                        <a href="https://www.instagram.com/ika.lutfii?lqvp=MWk2NXhjdW83dXo3eQ=="
+                           target="_blank" rel="noopener noreferrer" class="social-pill-item">
+                            <span class="social-pill-left">📸 instagram.com/ika.lutfii</span>
+                            <span>↗</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Kolom Kanan: Kirim Pesan Singkat -->
+                <div class="message-form-card contact-reveal">
+                    <h3>Kirim Pesan Singkat</h3>
+                    <p class="message-form-sub">
+                        Tinggalkan pesan Anda di bawah ini, saya akan membalasnya melalui email sesegera mungkin.
+                    </p>
+
+                    <form id="contactMessageForm" action="https://formspree.io/f/xdegqnzv" method="POST">
+                        <div class="form-row-2">
+                            <div class="form-field-group">
+                                <label for="senderName">Nama Lengkap</label>
+                                <input type="text" id="senderName" name="name" class="contact-input"
+                                       placeholder="Contoh: Budi Santoso" required>
+                            </div>
+                            <div class="form-field-group">
+                                <label for="senderEmail">Alamat Email</label>
+                                <input type="email" id="senderEmail" name="email" class="contact-input"
+                                       placeholder="nama@perusahaan.com" required>
+                            </div>
+                        </div>
+
+                        <div class="form-field-group">
+                            <label for="senderMessage">Pesan</label>
+                            <textarea id="senderMessage" name="message" class="contact-textarea"
+                                      placeholder="Ceritakan tentang proyek, peluang magang, atau kolaborasi Anda..." required></textarea>
+                        </div>
+
+                        <div class="form-submit-row">
+                            <button type="submit" id="sendMsgBtn" class="btn-send-msg">
+                                Kirim Pesan ➤
+                            </button>
+                            <span id="formStatusMsg" class="form-status-msg" aria-live="polite"></span>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Ika Lutfiani Rizqi • Dibuat dengan penuh semangat</p>
+    </footer>
+
+    <!-- SCRIPT: AUTO-SCROLL DARI HOME KE ABOUT ME & ACTIVE NAVBAR -->
+    <script>
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('.nav-links-track a');
+        const aboutSection = document.getElementById('about');
+        const counters = document.querySelectorAll('.counter');
+        const typedCodeEl = document.getElementById('typedCode');
+        const replayTypingBtn = document.getElementById('replayTypingBtn');
+
+        let autoScrolledFromHome = false;
+        let aboutAnimatedOnce = false;
+        let typingTimer = null;
+
+        // Teks kode yang akan diketik otomatis di dalam kotak hitam
+        const codeScript = `const developer = {
+  name: "Ika Lutfiani Rizqi",
+  program: "D3 Teknik Informatika",
+  interests: ["Web Dev", "YOLOv8 & OpenCV", "UI/UX"],
+  openForInternship: true
+};
+
+// Membangun solusi digital
+developer.buildAwesomeWeb();`;
+
+        // 1. Animasi angka menghitung cepat lalu berhenti di target (5, 3, 2026)
+        function runCounters() {
+            counters.forEach(counter => {
+                const target = parseInt(counter.getAttribute('data-target'), 10);
+                const duration = 2200; // lebih pelan & jelas (2.2 detik)
+                const frameRate = 45;  // jeda antar angka lebih santai
+                const totalSteps = Math.floor(duration / frameRate);
+                let step = 0;
+
+                counter.textContent = '0';
+
+                const interval = setInterval(() => {
+                    step++;
+                    const progress = 1 - Math.pow(1 - step / totalSteps, 2.2);
+                    const currentVal = Math.round(target * progress);
+                    counter.textContent = currentVal;
+
+                    if (step >= totalSteps) {
+                        clearInterval(interval);
+                        counter.textContent = target;
+                    }
+                }, frameRate);
+            });
+        }
+
+        // 2. Animasi mengetik kode karakter demi karakter
+        function startTypingCode() {
+            clearTimeout(typingTimer);
+            typedCodeEl.textContent = '';
+            let index = 0;
+
+            function typeNextChar() {
+                if (index < codeScript.length) {
+                    typedCodeEl.textContent += codeScript.charAt(index);
+                    index++;
+                    // Variasi kecepatan ketik agar terasa seperti sedang mengetik sungguhan
+                    const delay = codeScript.charAt(index - 1) === '\n' ? 75 : 22;
+                    typingTimer = setTimeout(typeNextChar, delay);
+                }
+            }
+
+            typeNextChar();
+        }
+
+        // 3. Pantau saat bagian About Me masuk ke layar
+        const aboutObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting && !aboutAnimatedOnce) {
+                    aboutAnimatedOnce = true;
+                    aboutSection.classList.add('is-visible');
+                    runCounters();
+                    startTypingCode();
+                } else if (!entry.isIntersecting && window.scrollY < 100) {
+                    // Reset saat kembali ke Home agar saat di-scroll turun animasinya bisa terulang
+                    aboutAnimatedOnce = false;
+                    aboutSection.classList.remove('is-visible');
+                    clearTimeout(typingTimer);
+                    typedCodeEl.textContent = '';
+                    counters.forEach(c => c.textContent = '0');
+                }
+            });
+        }, { threshold: 0.25 });
+
+        aboutObserver.observe(aboutSection);
+
+        aboutObserver.observe(aboutSection);
+
+        // Taruh di sini (baris 556)
+        const educationSection = document.getElementById('education');
+        const eduObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    educationSection.classList.add('is-visible');
+                } else if (window.scrollY < educationSection.offsetTop - 200) {
+                    educationSection.classList.remove('is-visible');
+                }
+            });
+        }, { threshold: 0.18 });
+
+        eduObserver.observe(educationSection);
+
+        document.querySelectorAll('.edu-card-full').forEach(card => {
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                card.style.setProperty('--mx', `${x}px`);
+                card.style.setProperty('--my', `${y}px`);
+            });
+        });
+
+        // Animasi muncul bagian Organization saat di-scroll masuk layar
+        const organizationSection = document.getElementById('organization');
+        const orgObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    organizationSection.classList.add('is-visible');
+                } else if (window.scrollY < organizationSection.offsetTop - 200) {
+                    organizationSection.classList.remove('is-visible');
+                }
+            });
+        }, { threshold: 0.18 });
+
+        orgObserver.observe(organizationSection);
+
+        // Efek cahaya mengikuti kursor di tiap kartu Organization
+        document.querySelectorAll('.org-card').forEach(card => {
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                card.style.setProperty('--mx', `${x}px`);
+                card.style.setProperty('--my', `${y}px`);
+            });
+        });
+
+        // Animasi muncul bagian Project saat di-scroll masuk layar
+        const projectsSection = document.getElementById('projects');
+        const projObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    projectsSection.classList.add('is-visible');
+                } else if (window.scrollY < projectsSection.offsetTop - 200) {
+                    projectsSection.classList.remove('is-visible');
+                }
+            });
+        }, { threshold: 0.14 });
+
+        projObserver.observe(projectsSection);
+
+        // Efek cahaya mengikuti kursor di tiap kartu Project
+        document.querySelectorAll('.proj-card').forEach(card => {
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                card.style.setProperty('--mx', `${x}px`);
+                card.style.setProperty('--my', `${y}px`);
+            });
+        });
+
+        // Data & kontrol modal detail proyek
+        const projectDetailsData = {
+            portofolio: {
+                badge: 'Web Development & UI/UX • Proyek Mandiri',
+                title: 'Personal Portfolio Website',
+                period: 'Nov 2026 – Sekarang',
+                role: 'Fokus kontribusi: perancangan struktur UI/UX, layout responsif, animasi scroll-reveal, simulasi terminal interaktif, serta katalog proyek dan sertifikasi.',
+                url: 'https://github.com/ikalutfi15'
+            },
+            yolo: {
+                badge: 'Computer Vision • Tugas Kuliah',
+                title: 'Implementasi Sistem Monitoring Kamera CCTV Berbasis Computer Vision untuk Deteksi Tas Tertinggal di Area Kampus Menggunakan YOLOv8',
+                period: '1 Okt 2026 – Sekarang',
+                role: 'Fokus kontribusi: pelabelan citra, pelatihan model YOLOv8, serta perancangan antarmuka front-end & back-end web untuk pemantauan real-time dan peringatan otomatis.',
+                url: 'https://github.com/ikalutfi15/deteksi-tas.git'
+            },
+            polivents: {
+                badge: 'Event Management System • Tugas Kuliah',
+                title: 'Sistem Informasi Seminar dan Konferensi POLIVENTS',
+                period: '1 Apr 2026 – 15 Jul 2026',
+                role: 'Fokus kontribusi: perancangan antarmuka, pengelolaan data pendaftaran, transaksi tiket terpadu, dan sistem review paper seminar/konferensi.',
+                url: 'http://git.informatikapolines.id/Kelompok9-Polivents/polivents.git'
+            },
+            amazeiq: {
+                badge: '2D Maze Game • Tugas Kuliah',
+                title: 'Pengembangan Game 2D AMAZEIQ',
+                period: '6 Jun 2026 – 17 Jul 2026',
+                role: 'Fokus kontribusi: pengembangan game edukasi 2D labirin di Unity, mekanik permainan, alur skor & waktu, sistem kuis interaktif, serta navigasi.',
+                url: 'https://drive.google.com/file/d/1bpBYoZwRo8rJpxrOObcYVdn73JLw3eKe/view?usp=sharing'
+            },
+            klinikgigi: {
+                badge: 'Healthcare & Admin System • Tugas Kuliah',
+                title: 'Aplikasi dan Website Admin K3 Dental Care',
+                period: '1 Sep 2025 – 27 Jan 2026',
+                role: 'Fokus kontribusi: sistem manajemen pasien, penjadwalan dokter, pembayaran nontunai, dan rekam medis digital untuk layanan klinik serta Home Care.',
+                url: 'https://github.com/wikadprly/klinikgigi.git'
+            },
+            tripfy: {
+                badge: 'UI/UX Design • Mobile App',
+                title: 'Desain UI/UX Aplikasi Wisata Tripfy',
+                period: '2025',
+                role: 'Fokus kontribusi: riset alur pengguna, wireframing, pembuatan design system, dan high-fidelity prototyping untuk fitur pencarian wisata Indonesia, itinerary liburan, serta ulasan pengunjung.',
+                url: '#'
+            }
+        };
+
+        function openProjectModal(key) {
+            const item = projectDetailsData[key];
+            if (!item) return;
+            document.getElementById('modalBadge').textContent = item.badge;
+            document.getElementById('modalTitle').textContent = item.title;
+            document.getElementById('modalPeriod').textContent = item.period;
+            document.getElementById('modalRole').textContent = item.role;
+            document.getElementById('modalLink').href = item.url;
+            document.getElementById('projModal').classList.add('open');
+        }
+
+        function closeProjectModal() {
+            document.getElementById('projModal').classList.remove('open');
+        }
+        const certificatesSection = document.getElementById('certificates');
+        const certObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    certificatesSection.classList.add('is-visible');
+                } else if (window.scrollY < certificatesSection.offsetTop - 200) {
+                    certificatesSection.classList.remove('is-visible');
+                }
+            });
+        }, { threshold: 0.15 });
+
+        certObserver.observe(certificatesSection);
+
+        document.querySelectorAll('.cert-card').forEach(card => {
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                card.style.setProperty('--mx', `${x}px`);
+                card.style.setProperty('--my', `${y}px`);
+            });
+        });
+
+        document.querySelectorAll('.cert-filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.cert-filter-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                const filter = btn.getAttribute('data-filter');
+
+                document.querySelectorAll('.cert-card').forEach(card => {
+                    const match = filter === 'all' || card.getAttribute('data-category') === filter;
+                    card.style.display = match ? 'flex' : 'none';
+                });
+            });
+        });
+
+        const certDetailsData = {
+            cyber: {
+                badge: 'Cisco Networking Academy',
+                title: 'Industrial Cybersecurity Essentials',
+                meta: 'Completed: 13 May 2026 • Cert ID: 738675e4-15cd-42ec-bc50-c7d1179ae252',
+                desc: 'Issued by South Bandung Informatic through the Cisco Networking Academy program, covering industrial network and system security fundamentals.',
+                url: 'Industrial_Cybersecurity_Essentials_certificate_ikaltfiarizqi-gmail-com_738675e4-15cd-42ec-bc50-c7d1179ae252.pdf'
+            },
+            ccna: {
+                badge: 'Cisco Networking Academy',
+                title: 'CCNA: Switching, Routing, and Wireless Essentials',
+                meta: 'Completed: 27 Nov 2025 • Instructor: Kuwat Santoso',
+                desc: 'Issued by South Bandung Informatic through the Cisco Networking Academy program, focusing on switching, routing, and wireless networking.',
+                url: 'CCNA-_Switching-_Routing-_and_Wireless_Essentials_certificate_lutfi-33424212-mhs-polines-ac-id_9e4b9dcd-b78e-435d-8413-9f076e6c9ec7 (1).pdf'
+            },
+            bigdata: {
+                badge: 'SOLUSI247 Certified Associate',
+                title: 'Big Data Analyst',
+                meta: 'ID: SCA511-2508-260141229 • Valid Until: January 31, 2030',
+                desc: 'Recognized by SOLUSI 247 / DATALEARNS247 for competencies in data and AI analytics.',
+                url: 'SCA511-2508-260141229-Ika Lutfiani Rizqi (1).pdf'
+            },
+            english: {
+                badge: 'Kampung Inggris Language',
+                title: 'Basic Intensive English Program',
+                meta: 'No. 35343 / IEP / II / 2025 • Issued: 22 February 2025',
+                desc: 'One-month intensive program in Pare with scores: Grammar 79, Speaking 81, Pronunciation 78, Vocabulary 92 (Average: 83 / Satisfactory).',
+                url: 'SERTIFIKAT IKA LUTFIANI RIZQI.pdf'
+            }
+        };
+
+        function openCertModal(key) {
+            const item = certDetailsData[key];
+            if (!item) return;
+            document.getElementById('certModalBadge').textContent = item.badge;
+            document.getElementById('certModalTitle').textContent = item.title;
+            document.getElementById('certModalMeta').textContent = item.meta;
+            document.getElementById('certModalDesc').textContent = item.desc;
+            document.getElementById('certModalLink').href = item.url;
+            document.getElementById('certModal').classList.add('open');
+        }
+
+        function closeCertModal() {
+            document.getElementById('certModal').classList.remove('open');
+        }
+
+        function openPdfPopup(title, filePath) {
+            const modal = document.getElementById('pdfPopupModal');
+            const frame = document.getElementById('pdfPopupFrame');
+            const titleEl = document.getElementById('pdfPopupTitle');
+
+            titleEl.textContent = title;
+            frame.src = encodeURI(filePath);
+            modal.classList.add('open');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closePdfPopup() {
+            const modal = document.getElementById('pdfPopupModal');
+            const frame = document.getElementById('pdfPopupFrame');
+
+            modal.classList.remove('open');
+            frame.src = '';
+            document.body.style.overflow = '';
+        }
+
+        // Animasi muncul bagian Contact saat di-scroll masuk layar
+        const contactSection = document.getElementById('contact');
+        const contactObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    contactSection.classList.add('is-visible');
+                } else if (window.scrollY < contactSection.offsetTop - 200) {
+                    contactSection.classList.remove('is-visible');
+                }
+            });
+        }, { threshold: 0.15 });
+
+        if (contactSection) {
+            contactObserver.observe(contactSection);
+        }
+
+        // Efek cahaya mengikuti kursor pada kartu Contact
+        document.querySelectorAll('.wa-hero-card, .social-links-card, .message-form-card').forEach(card => {
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                card.style.setProperty('--mx', `${x}px`);
+                card.style.setProperty('--my', `${y}px`);
+            });
+        });
+
+        // Pengiriman form "Kirim Pesan Singkat" ke endpoint email (Formspree)
+        const contactForm = document.getElementById('contactMessageForm');
+        const sendMsgBtn = document.getElementById('sendMsgBtn');
+        const formStatusMsg = document.getElementById('formStatusMsg');
+
+        if (contactForm) {
+            contactForm.addEventListener('submit', async (e) => {
+                e.preventDefault();
+                const endpoint = contactForm.getAttribute('action');
+
+                if (!endpoint || endpoint.includes('YOUR_FORMSPREE_ENDPOINT')) {
+                    formStatusMsg.textContent = 'Ganti YOUR_FORMSPREE_ENDPOINT dengan URL form Formspree kamu terlebih dahulu.';
+                    formStatusMsg.className = 'form-status-msg error';
+                    return;
+                }
+
+                sendMsgBtn.disabled = true;
+                sendMsgBtn.textContent = 'Mengirim...';
+                formStatusMsg.textContent = '';
+
+                try {
+                    const formData = new FormData(contactForm);
+                    const response = await fetch(endpoint, {
+                        method: 'POST',
+                        body: formData,
+                        headers: { 'Accept': 'application/json' }
+                    });
+
+                    if (response.ok) {
+                        formStatusMsg.textContent = 'Pesan berhasil dikirim! Terima kasih sudah menghubungi.';
+                        formStatusMsg.className = 'form-status-msg success';
+                        contactForm.reset();
+                    } else {
+                        formStatusMsg.textContent = 'Gagal mengirim pesan. Coba lagi atau kirim langsung ke email.';
+                        formStatusMsg.className = 'form-status-msg error';
+                    }
+                } catch (err) {
+                    formStatusMsg.textContent = 'Terjadi gangguan jaringan saat mengirim pesan.';
+                    formStatusMsg.className = 'form-status-msg error';
+                } finally {
+                    sendMsgBtn.disabled = false;
+                    sendMsgBtn.textContent = 'Kirim Pesan ➤';
+                }
+            });
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closePdfPopup();
+                closeCertModal();
+                closeProjectModal();
+            }
+        });
+
+        replayTypingBtn.addEventListener('click', startTypingCode);
+
+        // 4. Auto-scroll dari Home ke About Me & update tombol navbar aktif
+        window.addEventListener('scroll', () => {
+            let current = '';
+            const scrollY = window.scrollY;
+
+            if (scrollY > 30 && scrollY < 250 && !autoScrolledFromHome) {
+                autoScrolledFromHome = true;
+                aboutSection.scrollIntoView({ behavior: 'smooth' });
+            }
+            if (scrollY <= 10) {
+                autoScrolledFromHome = false;
+            }
+
+            sections.forEach(sec => {
+                const secTop = sec.offsetTop - 160;
+                if (scrollY >= secTop) {
+                    current = sec.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('active');
+                    link.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+                }
+            });
+        });
+
+        document.querySelectorAll('.about-photo-box').forEach(box => {
+            box.addEventListener('mousemove', (e) => {
+                const rect = box.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                box.style.setProperty('--mx', `${x}px`);
+                box.style.setProperty('--my', `${y}px`);
+            });
+        });
+    </script>
+    
+</body>
+</html>
