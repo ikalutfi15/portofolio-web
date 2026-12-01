@@ -13,10 +13,7 @@
         <nav class="floating-navbar" aria-label="Navigasi Utama">
             <div class="nav-brand-group">
                 <a href="#home" class="brand-name mono">&lt;Ika Lutfiani Rizqi/&gt;</a>
-                <span class="internship-pill mono">
-                    <span class="internship-dot"></span>
-                    Open for Internship
-                </span>
+                <button type="button" class="nav-toggle-btn" id="navToggleBtn" aria-label="Buka menu navigasi" aria-expanded="false">☰</button>
             </div>
 
             <div class="nav-links-track" id="navMenu">
@@ -29,11 +26,16 @@
                 <a href="#contact">Contact</a>
             </div>
 
-            <!-- Ganti href dengan nama file CV kamu, misalnya: CV_Ika_Lutfiani_Rizqi.pdf -->
-            <a href="https://drive.google.com/file/d/1_Y9ZrHRLij8ruf8TNhH9sljUr_lABdl6/view?usp=sharing"
-   target="_blank" rel="noopener noreferrer" class="btn-nav-cv">
-    View CV ↗
-</a>
+            <div class="nav-mobile-bottom">
+                <span class="internship-pill mono">
+                    <span class="internship-dot"></span>
+                    Open for Internship
+                </span>
+                <a href="https://drive.google.com/file/d/1_Y9ZrHRLij8ruf8TNhH9sljUr_lABdl6/view?usp=sharing"
+                   target="_blank" rel="noopener noreferrer" class="btn-cv-nav">
+                    View CV ↗
+                </a>
+            </div>
         </nav>
     </div>
 
@@ -1192,7 +1194,9 @@ developer.buildAwesomeWeb();`;
                 link.classList.remove('active');
                 if (link.getAttribute('href') === '#' + current) {
                     link.classList.add('active');
+                    if (window.innerWidth > 768) {
                     link.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+                    }
                 }
             });
         });
@@ -1206,6 +1210,23 @@ developer.buildAwesomeWeb();`;
                 box.style.setProperty('--my', `${y}px`);
             });
         });
+
+        const navToggleBtn = document.getElementById('navToggleBtn');
+const navMenu = document.getElementById('navMenu');
+
+if (navToggleBtn && navMenu) {
+    navToggleBtn.addEventListener('click', () => {
+        const isOpen = navMenu.classList.toggle('open');
+        navToggleBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+
+    navLinks.forEach(link => {
+        link.addEventListener('click', () => {
+            navMenu.classList.remove('open');
+            navToggleBtn.setAttribute('aria-expanded', 'false');
+        });
+    });
+}
     </script>
     
 </body>
