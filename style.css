@@ -2129,3 +2129,56 @@ footer {
         min-height: 340px;
     }
 }
+
+html,
+body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+section,
+.about-balanced-grid,
+.about-right-stack,
+.terminal-card,
+.code-block {
+    max-width: 100%;
+    min-width: 0;
+}
+
+.code-block {
+    white-space: pre-wrap;
+    word-break: break-word;
+    overflow-x: auto;
+}
+
+@media (max-width: 768px) {
+    .about-balanced-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .hero-title {
+        font-size: 1.75rem;
+        line-height: 1.2;
+        word-break: break-word;
+    }
+
+    .stats-row {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .stat-box {
+        padding: 12px 8px;
+        min-width: 0;
+    }
+
+    .stat-box h3 {
+        font-size: 1.25rem;
+    }
+
+    .stat-box p {
+        font-size: 0.68rem;
+    }
+}
