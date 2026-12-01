@@ -2152,6 +2152,33 @@ section,
 }
 
 @media (max-width: 768px) {
+    /* --- Aturan Header & Navigasi (Opsi 1) --- */
+    header,
+    nav,
+    .navbar,
+    .nav-container,
+    .nav-wrapper {
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    .nav-links-track {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        overflow-x: visible;
+        max-width: 100%;
+        padding: 6px;
+        border-radius: 18px;
+    }
+
+    .nav-links-track a {
+        font-size: 0.78rem;
+        padding: 6px 10px;
+        white-space: nowrap;
+    }
+
+    /* --- Aturan About Me, Judul & Stats --- */
     .about-balanced-grid {
         grid-template-columns: 1fr;
         gap: 18px;
